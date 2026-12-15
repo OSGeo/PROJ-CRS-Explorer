@@ -34,6 +34,6 @@ PROJCRS["NAD83(2011) / Oregon Columbia River East zone (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey."],
-        AREA["United States (USA) - Oregon - Columbia River area between approximately 122°03'W and 118°53'W."],
-        BBOX[45.49,-122.05,46.08,-118.89]],
+        AREA["United States (USA) - Oregon - Columbia River area between approximately 122°07'W and 118°20'W."],
+        BBOX[45.55,-122.12,45.93,-118.34]],
     ID["EPSG",6806]]

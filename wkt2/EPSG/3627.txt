@@ -37,5 +37,5 @@ PROJCRS["NAD83(NSRS2007) / New York Long Island",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - New York - counties of Bronx; Kings; Nassau; New York; Queens; Richmond; Suffolk."],
-        BBOX[40.47,-74.26,41.3,-71.8]],
+        BBOX[40.47,-74.26,41.32,-71.77]],
     ID["EPSG",3627]]

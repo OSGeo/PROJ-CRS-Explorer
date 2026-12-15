@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / InGCS LaGrange-Noble (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Indiana - counties of LaGrange and Noble."],
-        BBOX[41.26,-85.66,41.77,-85.19]],
+        BBOX[41.26,-85.66,41.76,-85.19]],
     ID["EPSG",7331]]

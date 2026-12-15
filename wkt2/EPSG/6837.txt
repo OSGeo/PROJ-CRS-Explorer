@@ -34,5 +34,5 @@ PROJCRS["NAD83(CORS96) / Oregon Ontario zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Ontario area."],
-        BBOX[43.41,-117.9,44.65,-116.7]],
+        BBOX[43.53,-117.67,44.63,-116.89]],
     ID["EPSG",6837]]

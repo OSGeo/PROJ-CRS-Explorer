@@ -1,6 +1,6 @@
 PROJCRS["GDM2000 / East Malaysia BRSO",
     BASEGEOGCRS["GDM2000",
-        DATUM["Geodetic Datum of Malaysia 2000",
+        DATUM["Geocentric Datum of Malaysia 2000",
             ELLIPSOID["GRS 1980",6378137,298.257222101,
                 LENGTHUNIT["metre",1]]],
         PRIMEM["Greenwich",0,
@@ -39,6 +39,6 @@ PROJCRS["GDM2000 / East Malaysia BRSO",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["Malaysia - East Malaysia (Sabah; Sarawak), onshore and offshore."],
+        AREA["Malaysia - Sabah and Sarawak - onshore and offshore."],
         BBOX[0.85,109.31,7.67,119.61]],
     ID["EPSG",3376]]

@@ -36,6 +36,6 @@ PROJCRS["NAD_1983_HARN_StatePlane_Connecticut_FIPS_0600",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - Connecticut - counties of Fairfield; Hartford; Litchfield; Middlesex; New Haven; New London; Tolland; Windham."],
-        BBOX[40.98,-73.73,42.05,-71.78]],
+        AREA["United States (USA) - Connecticut."],
+        BBOX[40.95,-73.73,42.06,-71.78]],
     ID["ESRI",102256]]

@@ -34,5 +34,5 @@ PROJCRS["NAD_1983_HARN_StatePlane_Nevada_West_FIPS_2703",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Nevada - counties of Churchill; Douglas; Esmeralda; Humboldt; Lyon; Mineral; Pershing; Storey; Washoe."],
-        BBOX[36.95,-120,42,-116.99]],
+        BBOX[36.97,-120.01,42.01,-117.01]],
     ID["ESRI",102309]]

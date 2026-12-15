@@ -40,5 +40,5 @@ PROJCRS["OCRS_Oregon_Coast_NAD_1983_CORS96_OM_Meters",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Oregon - coastal area."],
-        BBOX[41.89,-124.84,46.4,-123.35]],
+        BBOX[41.99,-124.71,46.19,-123.57]],
     ID["ESRI",102544]]

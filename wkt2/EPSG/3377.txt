@@ -1,6 +1,6 @@
-PROJCRS["GDM2000 / Johor Grid",
+PROJCRS["GDM2000 / Johor Grid (E-N)",
     BASEGEOGCRS["GDM2000",
-        DATUM["Geodetic Datum of Malaysia 2000",
+        DATUM["Geocentric Datum of Malaysia 2000",
             ELLIPSOID["GRS 1980",6378137,298.257222101,
                 LENGTHUNIT["metre",1]]],
         PRIMEM["Greenwich",0,
@@ -29,7 +29,7 @@ PROJCRS["GDM2000 / Johor Grid",
             ORDER[2],
             LENGTHUNIT["metre",1]],
     USAGE[
-        SCOPE["Cadastre."],
-        AREA["Malaysia - West Malaysia - Johor."],
+        SCOPE["Cadastre, engineering survey."],
+        AREA["Malaysia - Peninsular Malaysia - Johor."],
         BBOX[1.21,102.44,2.95,104.6]],
     ID["EPSG",3377]]

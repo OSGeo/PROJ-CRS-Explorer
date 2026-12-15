@@ -15,4 +15,5 @@ GEOGCRS["SHGD2015",
         SCOPE["Horizontal component of 3D system."],
         AREA["St Helena, Ascension and Tristan da Cunha - St Helena Island - onshore."],
         BBOX[-16.08,-5.85,-15.85,-5.59]],
-    ID["EPSG",7886]]
+    ID["EPSG",7886],
+    REMARK["Replaces Astro DOS 71 (code 4710) and St. Helena Tritan (code 7880) from 2015."]]

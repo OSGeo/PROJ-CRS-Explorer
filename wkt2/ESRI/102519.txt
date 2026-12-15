@@ -34,5 +34,5 @@ PROJCRS["OCRS_Santiam_Pass_NAD_1983_CORS96_TM_Feet_Intl",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Oregon - Sweet Home-Santiam Pass-Sisters area."],
-        BBOX[44.1,-122.51,44.66,-121.69]],
+        BBOX[44.05,-122.35,44.63,-121.7]],
     ID["ESRI",102519]]

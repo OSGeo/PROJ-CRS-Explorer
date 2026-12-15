@@ -39,6 +39,6 @@ PROJCRS["Kertau (RSO) / RSO Malaya (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["Malaysia - West Malaysia onshore."],
+        AREA["Malaysia - Peninsular Malaysia - onshore."],
         BBOX[1.21,99.59,6.72,104.6]],
     ID["EPSG",3168]]

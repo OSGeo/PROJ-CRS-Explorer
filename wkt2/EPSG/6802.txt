@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Canyonville-Grants Pass zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Canyonville-Grants Pass area."],
-        BBOX[42.49,-123.83,43.24,-122.43]],
+        BBOX[42.69,-123.83,43.19,-122.48]],
     ID["EPSG",6802]]

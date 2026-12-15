@@ -36,6 +36,6 @@ PROJCRS["California_SRS_Epoch_2017.50_(NAD83)_StatePlane_CA_V_US_Feet",
             LENGTHUNIT["US survey foot",0.304800609601219]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - California - counties Kern; Los Angeles; San Bernardino; San Luis Obispo; Santa Barbara; Ventura."],
-        BBOX[32.76,-121.42,35.81,-114.12]],
+        AREA["United States (USA) - California - counties of Kern; Los Angeles; San Bernardino; San Luis Obispo; Santa Barbara; Ventura."],
+        BBOX[33.65,-121.44,35.81,-114.13]],
     ID["ESRI",103895]]

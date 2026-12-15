@@ -39,6 +39,6 @@ PROJCRS["Timbalai 1948 / RSO Borneo (ch)",
             LENGTHUNIT["British chain (Sears 1922)",20.1167651215526]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["Brunei - onshore and offshore; Malaysia - East Malaysia (Sabah; Sarawak) - onshore and offshore."],
+        AREA["Brunei - onshore and offshore; Malaysia - Sabah and Sarawak - onshore and offshore."],
         BBOX[0.85,109.31,7.67,119.61]],
     ID["EPSG",29871]]

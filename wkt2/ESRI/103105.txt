@@ -34,6 +34,6 @@ PROJCRS["NAD_1983_2011_StatePlane_New_Jersey_FIPS_2900",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - New Jersey - counties of Atlantic; Bergen; Burlington; Camden; Cape May; Cumberland; Essex; Gloucester; Hudson; Hunterdon; Mercer; Middlesex; Monmouth; Morris; Ocean; Passaic; Salem; Somerset; Sussex; Union; Warren."],
-        BBOX[38.87,-75.6,41.36,-73.88]],
+        AREA["United States (USA) - New Jersey."],
+        BBOX[38.78,-75.57,41.36,-73.88]],
     ID["ESRI",103105]]

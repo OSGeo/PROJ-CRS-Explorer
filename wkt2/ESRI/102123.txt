@@ -40,5 +40,5 @@ PROJCRS["NAD_1983_Michigan_GeoRef_Meters",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Michigan."],
-        BBOX[41.69,-90.42,48.32,-82.13]],
+        BBOX[41.69,-90.42,48.31,-82.12]],
     ID["ESRI",102123]]

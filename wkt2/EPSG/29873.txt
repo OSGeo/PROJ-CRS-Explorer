@@ -39,6 +39,6 @@ PROJCRS["Timbalai 1948 / RSO Borneo (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Exploration and production operations in Brunei. Formerly also topographic mapping (large and medium scale) and engineering survey."],
-        AREA["Brunei - onshore and offshore; Malaysia - East Malaysia (Sabah; Sarawak) - onshore and offshore."],
+        AREA["Brunei - onshore and offshore; Malaysia - Sabah and Sarawak - onshore and offshore."],
         BBOX[0.85,109.31,7.67,119.61]],
     ID["EPSG",29873]]

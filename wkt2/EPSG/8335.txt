@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Prairie City-Brogan zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Prairie City-Brogan area."],
-        BBOX[44.16,-118.77,45.02,-117.48]],
+        BBOX[44.19,-118.64,45.03,-117.66]],
     ID["EPSG",8335]]

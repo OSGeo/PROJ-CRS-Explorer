@@ -36,6 +36,6 @@ PROJCRS["NAD27 / California zone IV",
             LENGTHUNIT["US survey foot",0.304800609601219]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["United States (USA) - California - counties Fresno; Inyo; Kings; Monterey; San Benito; Tulare."],
-        BBOX[35.78,-122.01,37.58,-115.62]],
+        AREA["United States (USA) - California - counties of Fresno; Inyo; Kings; Monterey; San Benito; Tulare."],
+        BBOX[35.78,-122.06,37.59,-115.64]],
     ID["EPSG",26744]]

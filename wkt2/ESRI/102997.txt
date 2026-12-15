@@ -37,6 +37,6 @@ PROJCRS["NAD_1983_2011_StatePlane_California_I_FIPS_0401",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - California - counties Del Norte; Humboldt; Lassen; Modoc; Plumas; Shasta; Siskiyou; Tehama; Trinity."],
-        BBOX[39.59,-124.45,42.01,-119.99]],
+        AREA["United States (USA) - California - counties of Del Norte; Humboldt; Lassen; Modoc; Plumas; Shasta; Siskiyou; Tehama; Trinity."],
+        BBOX[39.59,-124.49,42.01,-119.99]],
     ID["ESRI",102997]]

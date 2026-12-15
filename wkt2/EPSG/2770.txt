@@ -36,6 +36,6 @@ PROJCRS["NAD83(HARN) / California zone 5",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["United States (USA) - California - counties Kern; Los Angeles; San Bernardino; San Luis Obispo; Santa Barbara; Ventura."],
-        BBOX[32.76,-121.42,35.81,-114.12]],
+        AREA["United States (USA) - California - counties of Kern; Los Angeles; San Bernardino; San Luis Obispo; Santa Barbara; Ventura."],
+        BBOX[33.65,-121.44,35.81,-114.13]],
     ID["EPSG",2770]]

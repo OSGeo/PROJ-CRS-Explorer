@@ -37,5 +37,5 @@ PROJCRS["NAD83(HARN) / Puerto Rico and Virgin Is.",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["Puerto Rico and US Virgin Islands - onshore."],
-        BBOX[17.62,-67.97,18.57,-64.51]],
+        BBOX[17.62,-68,18.57,-64.51]],
     ID["EPSG",2866]]

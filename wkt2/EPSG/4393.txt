@@ -30,6 +30,6 @@ PROJCRS["Kertau 1968 / Selangor Grid",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Cadastre."],
-        AREA["Malaysia - West Malaysia - Selangor."],
+        AREA["Malaysia - Peninsular Malaysia - Selangor."],
         BBOX[2.54,100.76,3.87,101.97]],
     ID["EPSG",4393]]

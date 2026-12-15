@@ -1,5 +1,5 @@
 GEOGCRS["GDM2000",
-    DATUM["Geodetic Datum of Malaysia 2000",
+    DATUM["Geocentric Datum of Malaysia 2000",
         ELLIPSOID["GRS 1980",6378137,298.257222101,
             LENGTHUNIT["metre",1]]],
     PRIMEM["Greenwich",0,
@@ -13,7 +13,7 @@ GEOGCRS["GDM2000",
             ANGLEUNIT["degree",0.0174532925199433]],
     USAGE[
         SCOPE["Horizontal component of 3D system."],
-        AREA["Malaysia - onshore and offshore. Includes peninsular Malayasia, Sabah and Sarawak."],
+        AREA["Malaysia - onshore and offshore. Includes Peninsular Malaysia, Sabah and Sarawak."],
         BBOX[0.85,98.02,7.81,119.61]],
     ID["EPSG",4742],
-    REMARK["Replaces all earlier Malaysian geographic CRSs."]]
+    REMARK["Replaces all earlier Malaysian geographic CRSs. Replaced by GDM2000 (2006)."]]

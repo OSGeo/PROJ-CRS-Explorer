@@ -14,5 +14,5 @@ GEOGCRS["GCS_NAD_1983_HARN_Adj_WI_Marathon",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Wisconsin."],
-        BBOX[42.48,-92.89,47.31,-86.25]],
+        BBOX[42.49,-92.89,47.31,-86.24]],
     ID["ESRI",104836]]

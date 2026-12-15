@@ -38,5 +38,5 @@ PROJCRS["NAD83(2011) / Texas South",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - Texas - counties of Brooks; Cameron; Duval; Hidalgo; Jim Hogg; Jim Wells; Kenedy; Kleberg; Nueces; San Patricio; Starr; Webb; Willacy; Zapata."],
-        BBOX[25.83,-100.2,28.21,-96.85]],
+        BBOX[25.83,-100.22,28.21,-96.98]],
     ID["EPSG",6585]]

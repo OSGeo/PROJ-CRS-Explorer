@@ -1,6 +1,6 @@
-PROJCRS["GDM2000 / Terengganu Grid",
+PROJCRS["GDM2000 / Terengganu Grid (E-N)",
     BASEGEOGCRS["GDM2000",
-        DATUM["Geodetic Datum of Malaysia 2000",
+        DATUM["Geocentric Datum of Malaysia 2000",
             ELLIPSOID["GRS 1980",6378137,298.257222101,
                 LENGTHUNIT["metre",1]]],
         PRIMEM["Greenwich",0,
@@ -29,7 +29,7 @@ PROJCRS["GDM2000 / Terengganu Grid",
             ORDER[2],
             LENGTHUNIT["metre",1]],
     USAGE[
-        SCOPE["Cadastre."],
-        AREA["Malaysia - West Malaysia - Terengganu."],
+        SCOPE["Cadastre, engineering survey."],
+        AREA["Malaysia - Peninsular Malaysia - Terengganu."],
         BBOX[3.89,102.38,5.9,103.72]],
     ID["EPSG",3381]]

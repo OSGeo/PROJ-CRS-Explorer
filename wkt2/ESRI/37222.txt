@@ -13,6 +13,6 @@ GEOGCRS["GCS_Johnston_Island_1961",
             ANGLEUNIT["degree",0.0174532925199433]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States Minor Outlying Islands - Johnston Island."],
+        AREA["United States Minor Outlying Islands - Johnston Atoll."],
         BBOX[16.67,-169.59,16.79,-169.47]],
     ID["ESRI",37222]]

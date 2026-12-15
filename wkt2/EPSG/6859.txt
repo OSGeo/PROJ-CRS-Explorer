@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Salem zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Salem area."],
-        BBOX[44.32,-123.73,45.3,-121.89]],
+        BBOX[44.45,-123.6,45.27,-121.94]],
     ID["EPSG",6859]]

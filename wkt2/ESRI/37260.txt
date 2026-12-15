@@ -14,5 +14,5 @@ GEOGCRS["GCS_Alaskan_Islands",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Alaska."],
-        BBOX[51.3,172.42,71.4,-129.99]],
+        BBOX[51.17,172.34,71.44,-129.97]],
     ID["ESRI",37260]]

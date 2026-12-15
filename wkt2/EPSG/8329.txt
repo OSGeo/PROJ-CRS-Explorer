@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Ochoco Summit zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Ochoco Summit area."],
-        BBOX[44.21,-121.01,44.61,-120.31]],
+        BBOX[44.28,-120.9,44.64,-120.38]],
     ID["EPSG",8329]]

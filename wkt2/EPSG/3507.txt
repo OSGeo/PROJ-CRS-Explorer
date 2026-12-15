@@ -36,6 +36,6 @@ PROJCRS["NAD83(NSRS2007) / Connecticut",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["United States (USA) - Connecticut - counties of Fairfield; Hartford; Litchfield; Middlesex; New Haven; New London; Tolland; Windham."],
-        BBOX[40.98,-73.73,42.05,-71.78]],
+        AREA["United States (USA) - Connecticut."],
+        BBOX[40.95,-73.73,42.06,-71.78]],
     ID["EPSG",3507]]

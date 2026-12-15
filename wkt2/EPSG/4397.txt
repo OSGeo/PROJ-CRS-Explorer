@@ -30,6 +30,6 @@ PROJCRS["Kertau 1968 / Perak Revised Grid",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Cadastre."],
-        AREA["Malaysia - West Malaysia - Perak."],
+        AREA["Malaysia - Peninsular Malaysia - Perak."],
         BBOX[3.66,100.07,5.92,102]],
     ID["EPSG",4397]]

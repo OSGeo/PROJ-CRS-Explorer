@@ -37,5 +37,5 @@ PROJCRS["NAD83(NSRS2007) / Oregon LCC (m)",
     USAGE[
         SCOPE["No official usage."],
         AREA["United States (USA) - Oregon."],
-        BBOX[41.98,-124.6,46.26,-116.47]],
+        BBOX[41.99,-124.71,46.3,-116.46]],
     ID["EPSG",3643]]

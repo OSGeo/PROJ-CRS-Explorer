@@ -30,6 +30,6 @@ PROJCRS["Kertau 1968 / Terengganu Grid",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Cadastre."],
-        AREA["Malaysia - West Malaysia - Terengganu."],
+        AREA["Malaysia - Peninsular Malaysia - Terengganu."],
         BBOX[3.89,102.38,5.9,103.72]],
     ID["EPSG",4394]]

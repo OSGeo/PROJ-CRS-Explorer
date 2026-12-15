@@ -34,5 +34,5 @@ PROJCRS["NAD83(CORS96) / Oregon Santiam Pass zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Sweet Home-Santiam Pass-Sisters area."],
-        BBOX[44.1,-122.51,44.66,-121.69]],
+        BBOX[44.05,-122.35,44.63,-121.7]],
     ID["EPSG",6860]]

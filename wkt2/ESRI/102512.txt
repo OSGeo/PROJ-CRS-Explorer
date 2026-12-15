@@ -34,5 +34,5 @@ PROJCRS["OCRS_La_Grande_NAD_1983_CORS96_TM_Feet_Intl",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Oregon - La Grande area."],
-        BBOX[45.13,-118.17,45.8,-117.14]],
+        BBOX[45.21,-118.15,45.64,-117.14]],
     ID["ESRI",102512]]

@@ -34,5 +34,5 @@ PROJCRS["NAD83(CORS96) / Oregon Eugene zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Eugene area."],
-        BBOX[43.74,-123.8,44.71,-122.18]],
+        BBOX[43.85,-123.68,44.46,-121.94]],
     ID["EPSG",6821]]

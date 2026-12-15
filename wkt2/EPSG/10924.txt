@@ -37,6 +37,6 @@ PROJCRS["CSRN2025 (NAD83 2011) / California zone 4",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["United States (USA) - California - counties Fresno; Inyo; Kings; Monterey; San Benito; Tulare."],
-        BBOX[35.78,-122.01,37.58,-115.62]],
+        AREA["United States (USA) - California - counties of Fresno; Inyo; Kings; Monterey; San Benito; Tulare."],
+        BBOX[35.78,-122.06,37.59,-115.64]],
     ID["EPSG",10924]]

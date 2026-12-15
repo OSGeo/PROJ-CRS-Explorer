@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Baker zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Baker City area."],
-        BBOX[44.6,-118.15,45.19,-117.37]],
+        BBOX[44.62,-118.15,45.22,-117.48]],
     ID["EPSG",6786]]

@@ -37,5 +37,5 @@ PROJCRS["NAD83(NSRS2007) / Virginia North",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - Virginia - counties of Arlington; Augusta; Bath; Caroline; Clarke; Culpeper; Fairfax; Fauquier; Frederick; Greene; Highland; King George; Loudoun; Madison; Orange; Page; Prince William; Rappahannock; Rockingham; Shenandoah; Spotsylvania; Stafford; Warren; Westmoreland."],
-        BBOX[37.77,-80.06,39.46,-76.51]],
+        BBOX[37.77,-80.06,39.47,-76.51]],
     ID["EPSG",3685]]

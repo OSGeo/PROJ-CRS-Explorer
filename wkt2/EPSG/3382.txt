@@ -1,6 +1,6 @@
-PROJCRS["GDM2000 / Pinang Grid",
+PROJCRS["GDM2000 / Pinang Grid (E-N)",
     BASEGEOGCRS["GDM2000",
-        DATUM["Geodetic Datum of Malaysia 2000",
+        DATUM["Geocentric Datum of Malaysia 2000",
             ELLIPSOID["GRS 1980",6378137,298.257222101,
                 LENGTHUNIT["metre",1]]],
         PRIMEM["Greenwich",0,
@@ -29,7 +29,7 @@ PROJCRS["GDM2000 / Pinang Grid",
             ORDER[2],
             LENGTHUNIT["metre",1]],
     USAGE[
-        SCOPE["Cadastre."],
-        AREA["Malaysia - West Malaysia - Pulau Pinang - Pinang (Penang) Island and Seberang Perai (Province Wellesley)."],
+        SCOPE["Cadastre, engineering survey."],
+        AREA["Malaysia - Peninsular Malaysia - Pulau Pinang - Pinang (Penang) Island and Seberang Perai (Province Wellesley)."],
         BBOX[5.12,100.12,5.59,100.56]],
     ID["EPSG",3382]]

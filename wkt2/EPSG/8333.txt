@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Pilot Rock-Ukiah zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Pilot Rock-Ukiah area."],
-        BBOX[44.99,-119.65,46.04,-118.11]],
+        BBOX[44.94,-119.64,45.64,-118.63]],
     ID["EPSG",8333]]

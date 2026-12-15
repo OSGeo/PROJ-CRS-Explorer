@@ -38,5 +38,5 @@ PROJCRS["NAD_1983_2011_StatePlane_Louisiana_North_FIPS_1701_Ft_US",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Louisiana - counties of Avoyelles; Bienville; Bossier; Caddo; Caldwell; Catahoula; Claiborne; Concordia; De Soto; East Carroll; Franklin; Grant; Jackson; La Salle; Lincoln; Madison; Morehouse; Natchitoches; Ouachita; Rapides; Red River; Richland; Sabine; Tensas; Union; Vernon; Webster; West Carroll; Winn."],
-        BBOX[30.85,-94.05,33.03,-90.86]],
+        BBOX[30.84,-94.05,33.02,-90.87]],
     ID["ESRI",103059]]

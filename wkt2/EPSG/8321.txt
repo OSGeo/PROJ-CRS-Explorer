@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Halfway zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Halfway area."],
-        BBOX[44.61,-117.61,45.28,-116.63]],
+        BBOX[44.62,-117.49,45.22,-116.7]],
     ID["EPSG",8321]]

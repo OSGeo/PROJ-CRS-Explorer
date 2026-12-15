@@ -34,5 +34,5 @@ PROJCRS["NAD83(HARN) / WISCRS Douglas (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - Douglas county."],
-        BBOX[46.15,-92.3,46.76,-91.55]],
+        BBOX[46.15,-92.3,46.9,-91.54]],
     ID["EPSG",8181]]

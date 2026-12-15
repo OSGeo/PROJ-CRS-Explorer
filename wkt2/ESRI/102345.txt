@@ -33,6 +33,6 @@ PROJCRS["NAD_1983_HARN_StatePlane_Vermont_FIPS_4400",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - Vermont - counties of Addison; Bennington; Caledonia; Chittenden; Essex; Franklin; Grand Isle; Lamoille; Orange; Orleans; Rutland; Washington; Windham; Windsor."],
-        BBOX[42.72,-73.44,45.03,-71.5]],
+        AREA["United States (USA) - Vermont."],
+        BBOX[42.72,-73.44,45.02,-71.46]],
     ID["ESRI",102345]]

@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Medford-Diamond Lake zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Medford-Diamond Lake area."],
-        BBOX[42.53,-122.73,43.34,-121.71]],
+        BBOX[42.44,-122.7,43.19,-122.02]],
     ID["EPSG",8324]]

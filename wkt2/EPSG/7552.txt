@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / WISCRS Iron (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - Iron county."],
-        BBOX[45.98,-90.56,46.6,-89.92]],
+        BBOX[45.98,-90.56,46.8,-89.92]],
     ID["EPSG",7552]]

@@ -40,5 +40,5 @@ PROJCRS["NAD83(CORS96) / Oregon Columbia River West zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Columbia River area west of approximately 121°30'W."],
-        BBOX[45.17,-124.33,46.56,-121.47]],
+        BBOX[45.76,-124.16,46.3,-122.76]],
     ID["EPSG",6809]]

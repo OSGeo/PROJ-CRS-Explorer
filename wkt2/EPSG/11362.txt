@@ -34,6 +34,6 @@ PROJCRS["NAD83(2011) / RMTCRS Butte 83 (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey."],
-        AREA["United States (USA) - Montana - Butte."],
-        BBOX[45.06,-113.65,46.36,-112.16]],
+        AREA["United States (USA) - Montana between approximately 45°09'N and 46°16'N and between approximately 113°31'W and 112°17'W - Butte."],
+        BBOX[45.16,-113.52,46.27,-112.28]],
     ID["EPSG",11362]]

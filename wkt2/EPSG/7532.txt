@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / WISCRS Brown (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - Brown county."],
-        BBOX[44.24,-88.26,44.68,-87.76]],
+        BBOX[44.24,-88.26,44.68,-87.75]],
     ID["EPSG",7532]]

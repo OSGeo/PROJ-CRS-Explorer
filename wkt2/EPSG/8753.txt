@@ -40,5 +40,5 @@ COMPOUNDCRS["NAD83 / Mississippi East (ftUS) + NAVD88 height (ftUS)",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - Mississippi - counties of Alcorn; Attala; Benton; Calhoun; Chickasaw; Choctaw; Clarke; Clay; Covington; Forrest; George; Greene; Hancock; Harrison; Itawamba; Jackson; Jasper; Jones; Kemper; Lafayette; Lamar; Lauderdale; Leake; Lee; Lowndes; Marshall; Monroe; Neshoba; Newton; Noxubee; Oktibbeha; Pearl River; Perry; Pontotoc; Prentiss; Scott; Smith; Stone; Tippah; Tishomingo; Union; Wayne; Webster; Winston."],
-        BBOX[30.01,-89.97,35.01,-88.09]],
+        BBOX[30.13,-89.97,35,-88.09]],
     ID["EPSG",8753]]

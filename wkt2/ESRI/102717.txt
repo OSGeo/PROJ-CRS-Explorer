@@ -34,5 +34,5 @@ PROJCRS["NAD_1983_StatePlane_New_York_West_FIPS_3103_Feet",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - New York - counties of Allegany; Cattaraugus; Chautauqua; Erie; Genesee; Livingston; Monroe; Niagara; Orleans; Wyoming."],
-        BBOX[41.99,-79.77,43.64,-77.36]],
+        BBOX[41.99,-79.77,43.64,-77.37]],
     ID["ESRI",102717]]

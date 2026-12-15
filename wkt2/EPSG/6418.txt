@@ -38,5 +38,5 @@ PROJCRS["NAD83(2011) / California zone 2 (ftUS)",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - California - counties of Alpine; Amador; Butte; Colusa; El Dorado; Glenn; Lake; Mendocino; Napa; Nevada; Placer; Sacramento; Sierra; Solano; Sonoma; Sutter; Yolo; Yuba."],
-        BBOX[38.02,-124.06,40.16,-119.54]],
+        BBOX[38.01,-124.14,40.16,-119.54]],
     ID["EPSG",6418]]

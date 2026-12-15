@@ -33,6 +33,6 @@ PROJCRS["NAD_1983_StatePlane_New_Hampshire_FIPS_2800_Feet",
             LENGTHUNIT["US survey foot",0.304800609601219]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - New Hampshire - counties of Belknap; Carroll; Cheshire; Coos; Grafton; Hillsborough; Merrimack; Rockingham; Strafford; Sullivan."],
-        BBOX[42.69,-72.56,45.31,-70.63]],
+        AREA["United States (USA) - New Hampshire."],
+        BBOX[42.69,-72.56,45.31,-70.57]],
     ID["ESRI",102710]]

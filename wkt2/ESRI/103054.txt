@@ -38,5 +38,5 @@ PROJCRS["NAD_1983_2011_StatePlane_Kentucky_FIPS_1600_Ft_US",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Kentucky."],
-        BBOX[36.49,-89.57,39.15,-81.95]],
+        BBOX[36.49,-89.58,39.15,-81.96]],
     ID["ESRI",103054]]

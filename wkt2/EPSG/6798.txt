@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Bend-Burns zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Bend-Burns area."],
-        BBOX[43.34,-120.95,44.28,-118.8]],
+        BBOX[43.45,-120.77,44.41,-119.21]],
     ID["EPSG",6798]]

@@ -1,7 +1,8 @@
-GEODCRS["REGVEN",
+GEODCRS["SIRGAS-REGVEN",
     DATUM["Red Geodesica Venezolana",
         ELLIPSOID["GRS 1980",6378137,298.257222101,
-            LENGTHUNIT["metre",1]]],
+            LENGTHUNIT["metre",1]],
+        ANCHOREPOCH[1995.4]],
     PRIMEM["Greenwich",0,
         ANGLEUNIT["degree",0.0174532925199433]],
     CS[Cartesian,3],
@@ -19,4 +20,4 @@ GEODCRS["REGVEN",
         AREA["Venezuela - onshore and offshore."],
         BBOX[0.64,-73.38,16.75,-58.95]],
     ID["EPSG",4962],
-    REMARK["Densification in Venezuela of SIRGAS."]]
+    REMARK["Densification in Venezuela of SIRGAS 1995."]]

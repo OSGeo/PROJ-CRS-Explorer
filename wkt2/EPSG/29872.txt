@@ -39,6 +39,6 @@ PROJCRS["Timbalai 1948 / RSO Borneo (ftSe)",
             LENGTHUNIT["British foot (Sears 1922)",0.304799471538676]],
     USAGE[
         SCOPE["Oil and gas exploration and production."],
-        AREA["Malaysia - East Malaysia (Sabah; Sarawak), onshore and offshore."],
+        AREA["Malaysia - Sabah and Sarawak - onshore and offshore."],
         BBOX[0.85,109.31,7.67,119.61]],
     ID["EPSG",29872]]

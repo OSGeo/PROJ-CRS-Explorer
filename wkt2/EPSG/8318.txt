@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Dayville-Prairie City zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Dayville-Prairie City area."],
-        BBOX[44.24,-119.89,44.94,-118.61]],
+        BBOX[44.27,-120.17,45.03,-118.63]],
     ID["EPSG",8318]]

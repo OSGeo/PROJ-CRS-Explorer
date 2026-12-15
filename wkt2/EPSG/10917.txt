@@ -38,5 +38,5 @@ PROJCRS["CSRN2025 (NAD83 2011) / California Albers",
     USAGE[
         SCOPE["State-wide spatial data management."],
         AREA["United States (USA) - California."],
-        BBOX[32.53,-124.45,42.01,-114.12]],
+        BBOX[32.52,-124.49,42.01,-114.13]],
     ID["EPSG",10917]]

@@ -37,5 +37,5 @@ PROJCRS["NAD83(NSRS2007) / Alaska Albers",
     USAGE[
         SCOPE["Topographic mapping (small scale)."],
         AREA["United States (USA) - Alaska."],
-        BBOX[51.3,172.42,71.4,-129.99]],
+        BBOX[51.17,172.34,71.44,-129.97]],
     ID["EPSG",3467]]

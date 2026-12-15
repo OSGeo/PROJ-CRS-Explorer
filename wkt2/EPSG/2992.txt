@@ -37,5 +37,5 @@ PROJCRS["NAD83 / Oregon GIC Lambert (ft)",
     USAGE[
         SCOPE["State-wide spatial data management."],
         AREA["United States (USA) - Oregon."],
-        BBOX[41.98,-124.6,46.26,-116.47]],
+        BBOX[41.99,-124.71,46.3,-116.46]],
     ID["EPSG",2992]]

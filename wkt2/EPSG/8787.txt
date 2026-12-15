@@ -39,6 +39,6 @@ COMPOUNDCRS["NAD83 / Vermont (ftUS) + NAVD88 height (ftUS)",
                 LENGTHUNIT["US survey foot",0.304800609601219]]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["United States (USA) - Vermont - counties of Addison; Bennington; Caledonia; Chittenden; Essex; Franklin; Grand Isle; Lamoille; Orange; Orleans; Rutland; Washington; Windham; Windsor."],
-        BBOX[42.72,-73.44,45.03,-71.5]],
+        AREA["United States (USA) - Vermont."],
+        BBOX[42.72,-73.44,45.02,-71.46]],
     ID["EPSG",8787]]

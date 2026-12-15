@@ -37,5 +37,5 @@ PROJCRS["NAD83 / TWDB GM",
     USAGE[
         SCOPE["Mapping and data analysis for Texas Water Development Board groundwater modeling."],
         AREA["United States (USA) - Texas."],
-        BBOX[25.83,-106.66,36.5,-93.5]],
+        BBOX[25.83,-106.65,36.51,-93.5]],
     ID["EPSG",10480]]

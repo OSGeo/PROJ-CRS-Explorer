@@ -37,5 +37,5 @@ PROJCRS["NAD_1983_CORS96_StatePlane_Virginia_North_FIPS_4501",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Virginia - counties of Arlington; Augusta; Bath; Caroline; Clarke; Culpeper; Fairfax; Fauquier; Frederick; Greene; Highland; King George; Loudoun; Madison; Orange; Page; Prince William; Rappahannock; Rockingham; Shenandoah; Spotsylvania; Stafford; Warren; Westmoreland."],
-        BBOX[37.77,-80.06,39.46,-76.51]],
+        BBOX[37.77,-80.06,39.47,-76.51]],
     ID["ESRI",103559]]

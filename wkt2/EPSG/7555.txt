@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / WISCRS Kewaunee, Manitowoc and Sheboygan (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - counties of Kewaunee, Manitowoc and Sheboygan."],
-        BBOX[43.54,-88.17,44.68,-87.37]],
+        BBOX[43.54,-88.17,44.68,-86.77]],
     ID["EPSG",7555]]

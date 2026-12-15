@@ -37,5 +37,5 @@ PROJCRS["NAD_1927_Texas_Statewide_Mapping_System",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Texas."],
-        BBOX[25.83,-106.66,36.5,-93.5]],
+        BBOX[25.83,-106.65,36.51,-93.5]],
     ID["ESRI",102119]]

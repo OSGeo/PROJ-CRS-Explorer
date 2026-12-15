@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Wisconsin Transverse Mercator",
     USAGE[
         SCOPE["State-wide spatial data management."],
         AREA["United States (USA) - Wisconsin."],
-        BBOX[42.48,-92.89,47.31,-86.25]],
+        BBOX[42.49,-92.89,47.31,-86.24]],
     ID["EPSG",6610]]

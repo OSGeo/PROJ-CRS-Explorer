@@ -34,5 +34,5 @@ PROJCRS["NAD83(NSRS2007) / Mississippi TM",
     USAGE[
         SCOPE["State-wide spatial data management."],
         AREA["United States (USA) - Mississippi."],
-        BBOX[30.01,-91.65,35.01,-88.09]],
+        BBOX[30.13,-91.66,35,-88.09]],
     ID["EPSG",3816]]

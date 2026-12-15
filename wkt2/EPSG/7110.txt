@@ -34,6 +34,6 @@ PROJCRS["NAD83(2011) / RMTCRS Blackfeet (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey."],
-        AREA["United States (USA) - Montana - Blackfeet Indian Reservation."],
-        BBOX[48,-113.84,49.01,-112]],
+        AREA["United States (USA) - Montana north of approximately 48°07'N and between approximately 113°31'W and 112°10'W - Blackfeet Indian Reservation."],
+        BBOX[48.12,-113.52,49,-112.18]],
     ID["EPSG",7110]]
