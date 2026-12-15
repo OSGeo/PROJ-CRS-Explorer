@@ -38,5 +38,5 @@ PROJCRS["NAD_1983_2011_Texas_Centric_Mapping_System_Lambert",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Texas."],
-        BBOX[25.83,-106.66,36.5,-93.5]],
+        BBOX[25.83,-106.65,36.51,-93.5]],
     ID["ESRI",102972]]

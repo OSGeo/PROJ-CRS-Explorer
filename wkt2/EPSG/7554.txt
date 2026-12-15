@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / WISCRS Kenosha, Milwaukee, Ozaukee and Racine (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - counties of Kenosha, Milwaukee, Ozaukee and Racine."],
-        BBOX[42.49,-88.31,43.55,-87.75]],
+        BBOX[42.49,-88.31,43.55,-87.01]],
     ID["EPSG",7554]]

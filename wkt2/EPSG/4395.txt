@@ -30,6 +30,6 @@ PROJCRS["Kertau 1968 / Pinang Grid",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Cadastre."],
-        AREA["Malaysia - West Malaysia - Pulau Pinang - Pinang (Penang) Island and Seberang Perai (Province Wellesley)."],
+        AREA["Malaysia - Peninsular Malaysia - Pulau Pinang - Pinang (Penang) Island and Seberang Perai (Province Wellesley)."],
         BBOX[5.12,100.12,5.59,100.56]],
     ID["EPSG",4395]]

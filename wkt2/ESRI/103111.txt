@@ -35,5 +35,5 @@ PROJCRS["NAD_1983_2011_StatePlane_New_Mexico_Central_FIPS_3002_Ft_US",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - New Mexico - counties of Bernalillo; Dona Ana; Lincoln; Los Alamos; Otero; Rio Arriba; Sandoval; Santa Fe; Socorro; Taos; Torrance; Valencia."],
-        BBOX[31.78,-107.73,37,-104.84]],
+        BBOX[31.78,-107.73,37.01,-104.84]],
     ID["ESRI",103111]]

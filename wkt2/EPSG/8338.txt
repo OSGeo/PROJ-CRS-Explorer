@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Riley-Lakeview zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Riley-Lakeview area."],
-        BBOX[41.88,-120.97,43.45,-119.15]],
+        BBOX[41.99,-120.95,43.46,-119.44]],
     ID["EPSG",8338]]

@@ -34,6 +34,6 @@ PROJCRS["NAD83(2011) / RMTCRS Crow (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey."],
-        AREA["United States (USA) - Montana - Crow Indian Reservation."],
-        BBOX[44.99,-108.84,46.09,-106.66]],
+        AREA["United States (USA) - Montana south of approximately 46°03'N and between approximately 108°42'W and 106°52'W - Crow Indian Reservation."],
+        BBOX[44.99,-108.7,46.05,-106.87]],
     ID["EPSG",7115]]

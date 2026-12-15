@@ -37,5 +37,5 @@ PROJCRS["NAD_1983_HARN_Adj_MN_Cook_North_Feet",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Minnesota."],
-        BBOX[43.49,-97.22,49.38,-89.49]],
+        BBOX[43.49,-97.24,49.39,-89.48]],
     ID["ESRI",103722]]

@@ -37,5 +37,5 @@ PROJCRS["NAD83(NSRS2007) / Washington North (ftUS)",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - Washington - counties of Chelan; Clallam; Douglas; Ferry; Grant north of approximately 47°30'N; Island; Jefferson; King; Kitsap; Lincoln; Okanogan; Pend Oreille; San Juan; Skagit; Snohomish; Spokane; Stevens; Whatcom."],
-        BBOX[47.08,-124.79,49.05,-117.02]],
+        BBOX[47.08,-124.85,49.01,-117.03]],
     ID["EPSG",3690]]

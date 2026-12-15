@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / IaRCS zone 6",
     USAGE[
         SCOPE["Highway engineering."],
         AREA["United States (USA) - Iowa - counties of Crawford; Fremont; Harrison; Mills; Monona; Pottawattamie; Shelby."],
-        BBOX[40.58,-96.37,42.22,-95.04]],
+        BBOX[40.58,-96.36,42.22,-95.04]],
     ID["EPSG",7062]]

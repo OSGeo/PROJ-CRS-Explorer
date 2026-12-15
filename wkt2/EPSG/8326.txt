@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Mitchell zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Mitchell area."],
-        BBOX[44.38,-120.56,44.78,-119.82]],
+        BBOX[44.4,-120.39,44.78,-119.83]],
     ID["EPSG",8326]]

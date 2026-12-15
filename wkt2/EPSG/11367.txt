@@ -40,6 +40,6 @@ PROJCRS["NAD83(2011) / RMTCRS Flathead 83 (ft)",
             LENGTHUNIT["foot",0.3048]],
     USAGE[
         SCOPE["Engineering survey."],
-        AREA["United States (USA) - Montana - Flathead."],
-        BBOX[47.7,-115.39,49.09,-112.91]],
+        AREA["United States (USA) - Montana north of approximately 47°47'N and between approximately 115°15'W and 113°03'W - Flathead."],
+        BBOX[47.78,-115.26,49.01,-113.05]],
     ID["EPSG",11367]]

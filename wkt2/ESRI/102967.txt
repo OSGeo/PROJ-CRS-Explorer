@@ -38,5 +38,5 @@ PROJCRS["NAD_1983_2011_Florida_GDL_Albers",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Florida."],
-        BBOX[24.41,-87.63,31.01,-79.97]],
+        BBOX[24.39,-87.64,31.01,-79.97]],
     ID["ESRI",102967]]

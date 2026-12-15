@@ -39,6 +39,6 @@ PROJCRS["Kertau (RSO) / RSO Malaya (ch)",
             LENGTHUNIT["British chain (Sears 1922 truncated)",20.116756]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["Malaysia - West Malaysia onshore."],
+        AREA["Malaysia - Peninsular Malaysia - onshore."],
         BBOX[1.21,99.59,6.72,104.6]],
     ID["EPSG",3167]]

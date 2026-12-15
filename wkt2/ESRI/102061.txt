@@ -38,6 +38,6 @@ PROJCRS["Everest_Modified_1969_RSO_Malaya_Meters",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Not known."],
-        AREA["Malaysia - West Malaysia onshore."],
+        AREA["Malaysia - Peninsular Malaysia - onshore."],
         BBOX[1.21,99.59,6.72,104.6]],
     ID["ESRI",102061]]

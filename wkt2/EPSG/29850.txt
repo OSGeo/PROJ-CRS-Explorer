@@ -33,6 +33,6 @@ PROJCRS["Timbalai 1948 / UTM zone 50N",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["Brunei - onshore and offshore east of 114°E; Malaysia - East Malaysia (Sabah, Sarawak) onshore and offshore east of 114°E)."],
+        AREA["Brunei - onshore and offshore east of 114°E; Malaysia - Sabah and  Sarawak - onshore and offshore east of 114°E."],
         BBOX[1.43,114,7.67,119.61]],
     ID["EPSG",29850]]

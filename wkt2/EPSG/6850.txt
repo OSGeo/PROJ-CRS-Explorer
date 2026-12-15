@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Pendleton-La Grande zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Pendleton-La Grande area."],
-        BBOX[45.13,-118.64,45.64,-118.09]],
+        BBOX[45.02,-118.64,45.64,-118.14]],
     ID["EPSG",6850]]

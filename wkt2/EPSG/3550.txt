@@ -37,5 +37,5 @@ PROJCRS["NAD83(NSRS2007) / Louisiana North",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - Louisiana - counties of Avoyelles; Bienville; Bossier; Caddo; Caldwell; Catahoula; Claiborne; Concordia; De Soto; East Carroll; Franklin; Grant; Jackson; La Salle; Lincoln; Madison; Morehouse; Natchitoches; Ouachita; Rapides; Red River; Richland; Sabine; Tensas; Union; Vernon; Webster; West Carroll; Winn."],
-        BBOX[30.85,-94.05,33.03,-90.86]],
+        BBOX[30.84,-94.05,33.02,-90.87]],
     ID["EPSG",3550]]

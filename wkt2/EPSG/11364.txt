@@ -34,6 +34,6 @@ PROJCRS["NAD83(2011) / RMTCRS Canyon Ferry 83 (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey."],
-        AREA["United States (USA) - Montana - Canyon Ferry."],
-        BBOX[45.96,-112.67,47.18,-110.14]],
+        AREA["United States (USA) - Montana between approximately 46°03'N and 47°05'N and between approximately 112°33'W and 110°16'W - Canyon Ferry."],
+        BBOX[46.04,-112.54,47.09,-110.27]],
     ID["EPSG",11364]]

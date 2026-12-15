@@ -37,5 +37,5 @@ PROJCRS["NAD83(HARN) / Kentucky Single Zone (ftUS)",
     USAGE[
         SCOPE["State-wide spatial data management."],
         AREA["United States (USA) - Kentucky."],
-        BBOX[36.49,-89.57,39.15,-81.95]],
+        BBOX[36.49,-89.58,39.15,-81.96]],
     ID["EPSG",3091]]

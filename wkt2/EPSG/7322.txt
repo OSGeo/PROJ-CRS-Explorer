@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / InGCS Jay (ftUS)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Indiana - Jay county."],
-        BBOX[40.3,-85.22,40.58,-84.8]],
+        BBOX[40.3,-85.23,40.58,-84.8]],
     ID["EPSG",7322]]

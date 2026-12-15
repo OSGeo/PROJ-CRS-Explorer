@@ -36,6 +36,6 @@ PROJCRS["NAD_1983_StatePlane_California_VI_FIPS_0406_Feet",
             LENGTHUNIT["US survey foot",0.304800609601219]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - California - counties Imperial; Orange; Riverside; San Diego."],
-        BBOX[32.53,-118.15,34.08,-114.42]],
+        AREA["United States (USA) - California - counties of Imperial; Orange; Riverside; San Diego."],
+        BBOX[32.52,-119.64,34.08,-114.43]],
     ID["ESRI",102646]]

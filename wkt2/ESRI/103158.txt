@@ -38,5 +38,5 @@ PROJCRS["NAD_1983_2011_StatePlane_Texas_North_FIPS_4201_Ft_US",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Texas - counties of: Armstrong; Briscoe; Carson; Castro; Childress; Collingsworth; Dallam; Deaf Smith; Donley; Gray; Hall; Hansford; Hartley; Hemphill; Hutchinson; Lipscomb; Moore; Ochiltree; Oldham; Parmer; Potter; Randall; Roberts; Sherman; Swisher; Wheeler."],
-        BBOX[34.3,-103.03,36.5,-99.99]],
+        BBOX[34.31,-103.05,36.51,-99.99]],
     ID["ESRI",103158]]

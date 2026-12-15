@@ -40,5 +40,5 @@ COMPOUNDCRS["NAD83 / New York West (ftUS) + NAVD88 height (ftUS)",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - New York - counties of Allegany; Cattaraugus; Chautauqua; Erie; Genesee; Livingston; Monroe; Niagara; Orleans; Wyoming."],
-        BBOX[41.99,-79.77,43.64,-77.36]],
+        BBOX[41.99,-79.77,43.64,-77.37]],
     ID["EPSG",8766]]

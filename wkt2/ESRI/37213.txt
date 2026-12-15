@@ -13,6 +13,6 @@ GEOGCRS["GCS_Tern_Island_1961",
             ANGLEUNIT["degree",0.0174532925199433]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - Hawaii - Tern Island and Sorel Atoll."],
+        AREA["United States (USA) - Hawaii northwestern islands - Tern Island and Sorel Atoll."],
         BBOX[23.69,-166.36,23.93,-166.03]],
     ID["ESRI",37213]]

@@ -36,6 +36,6 @@ PROJCRS["NAD83 / California zone 1",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["United States (USA) - California - counties Del Norte; Humboldt; Lassen; Modoc; Plumas; Shasta; Siskiyou; Tehama; Trinity."],
-        BBOX[39.59,-124.45,42.01,-119.99]],
+        AREA["United States (USA) - California - counties of Del Norte; Humboldt; Lassen; Modoc; Plumas; Shasta; Siskiyou; Tehama; Trinity."],
+        BBOX[39.59,-124.49,42.01,-119.99]],
     ID["EPSG",26941]]

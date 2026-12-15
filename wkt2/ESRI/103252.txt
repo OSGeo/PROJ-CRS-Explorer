@@ -33,6 +33,6 @@ PROJCRS["NAD_1983_CORS96_StatePlane_Delaware_FIPS_0700",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - Delaware - counties of Kent; New Castle; Sussex."],
-        BBOX[38.44,-75.8,39.85,-74.97]],
+        AREA["United States (USA) - Delaware."],
+        BBOX[38.45,-75.79,39.84,-74.98]],
     ID["ESRI",103252]]

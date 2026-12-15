@@ -37,5 +37,5 @@ PROJCRS["NAD_1983_California_Teale_Albers_Ft_Intl",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - California."],
-        BBOX[32.53,-124.45,42.01,-114.12]],
+        BBOX[32.52,-124.49,42.01,-114.13]],
     ID["ESRI",102760]]

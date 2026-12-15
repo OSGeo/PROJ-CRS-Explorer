@@ -33,6 +33,6 @@ PROJCRS["Kertau 1968 / UTM zone 48N",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["Malaysia - onshore West Malaysia east of 102°E and offshore east coast."],
+        AREA["Malaysia - onshore Peninsular Malaysia east of 102°E and offshore east coast."],
         BBOX[1.21,102,7.81,105.82]],
     ID["EPSG",24548]]

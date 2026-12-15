@@ -35,5 +35,5 @@ PROJCRS["NAD_1983_2011_Mississippi_TM",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Mississippi."],
-        BBOX[30.01,-91.65,35.01,-88.09]],
+        BBOX[30.13,-91.66,35,-88.09]],
     ID["ESRI",102963]]

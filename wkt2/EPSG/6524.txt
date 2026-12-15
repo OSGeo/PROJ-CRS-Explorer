@@ -34,6 +34,6 @@ PROJCRS["NAD83(2011) / New Hampshire",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["United States (USA) - New Hampshire - counties of Belknap; Carroll; Cheshire; Coos; Grafton; Hillsborough; Merrimack; Rockingham; Strafford; Sullivan."],
-        BBOX[42.69,-72.56,45.31,-70.63]],
+        AREA["United States (USA) - New Hampshire."],
+        BBOX[42.69,-72.56,45.31,-70.57]],
     ID["EPSG",6524]]

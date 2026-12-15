@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Willamette Pass zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Willamette Pass area."],
-        BBOX[42.99,-122.26,44.18,-121.48]],
+        BBOX[43.18,-122.3,44.06,-121.7]],
     ID["EPSG",8348]]

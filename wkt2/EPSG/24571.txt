@@ -39,6 +39,6 @@ PROJCRS["Kertau / R.S.O. Malaya (ch)",
             LENGTHUNIT["British chain (Benoit 1895 B)",20.1167824943759]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["Malaysia - West Malaysia onshore."],
+        AREA["Malaysia - Peninsular Malaysia - onshore."],
         BBOX[1.21,99.59,6.72,104.6]],
     ID["EPSG",24571]]

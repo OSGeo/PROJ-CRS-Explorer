@@ -13,7 +13,7 @@ GEOGCRS["Hartebeesthoek94",
             ANGLEUNIT["degree",0.0174532925199433]],
     USAGE[
         SCOPE["Horizontal component of 3D system."],
-        AREA["Eswatini (Swaziland); Lesotho; South Africa - onshore and offshore."],
-        BBOX[-50.32,13.33,-22.13,42.85]],
+        AREA["South Africa - mainland onshore."],
+        BBOX[-34.88,16.45,-22.13,32.95]],
     ID["EPSG",4148],
     REMARK["Replaces Cape (code 4222) from 1999."]]

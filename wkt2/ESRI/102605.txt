@@ -34,5 +34,5 @@ PROJCRS["NAD_1983_Idaho_TM",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Idaho."],
-        BBOX[41.99,-117.24,49.01,-111.04]],
+        BBOX[41.98,-117.25,49.01,-111.04]],
     ID["ESRI",102605]]

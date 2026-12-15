@@ -37,5 +37,5 @@ PROJCRS["NAD_1983_HARN_StatePlane_Washington_South_FIPS_4602",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Washington - counties of Adams; Asotin; Benton; Clark; Columbia; Cowlitz; Franklin; Garfield; Grant south of approximately 47°30'N; Grays Harbor; Kittitas; Klickitat; Lewis; Mason; Pacific; Pierce; Skamania; Thurston; Wahkiakum; Walla Walla; Whitman; Yakima."],
-        BBOX[45.54,-124.4,47.61,-116.91]],
+        BBOX[45.54,-124.43,47.61,-116.91]],
     ID["ESRI",102349]]

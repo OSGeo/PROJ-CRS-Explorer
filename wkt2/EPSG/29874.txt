@@ -39,6 +39,6 @@ PROJCRS["Timbalai 1948 / RSO Sarawak LSD (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["Malaysia - East Malaysia - Sarawak onshore."],
+        AREA["Malaysia - Sarawak - onshore."],
         BBOX[0.85,109.54,5.03,115.69]],
     ID["EPSG",29874]]

@@ -30,6 +30,6 @@ PROJCRS["Kertau 1968 / Kelantan Grid",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Cadastre."],
-        AREA["Malaysia - West Malaysia - Kelantan."],
+        AREA["Malaysia - Peninsular Malaysia - Kelantan."],
         BBOX[4.54,101.33,6.29,102.67]],
     ID["EPSG",4398]]

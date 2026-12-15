@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Portland zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Portland area."],
-        BBOX[45.23,-123.53,46.01,-122.11]],
+        BBOX[45.26,-123.26,45.77,-122.11]],
     ID["EPSG",6855]]

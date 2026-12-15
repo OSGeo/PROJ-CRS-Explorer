@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Bend-Redmond-Prineville zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Bend-Redmond-Prineville area."],
-        BBOX[43.76,-121.88,44.98,-119.79]],
+        BBOX[43.88,-121.71,44.63,-119.99]],
     ID["EPSG",6794]]

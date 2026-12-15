@@ -37,5 +37,5 @@ PROJCRS["NAD83 / Virginia Lambert",
     USAGE[
         SCOPE["State-wide spatial data management."],
         AREA["United States (USA) - Virginia."],
-        BBOX[36.54,-83.68,39.46,-75.31]],
+        BBOX[36.54,-83.68,39.47,-75.16]],
     ID["EPSG",3968]]

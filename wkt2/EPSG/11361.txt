@@ -34,6 +34,6 @@ PROJCRS["NAD83(2011) / RMTCRS Big Timber 83 (ft)",
             LENGTHUNIT["foot",0.3048]],
     USAGE[
         SCOPE["Engineering survey."],
-        AREA["United States (USA) - Montana - Big Timber."],
-        BBOX[44.9,-111.17,46.31,-109.29]],
+        AREA["United States (USA) - Montana south of approximately 46°14'N and between approximately 111°03'W and 109°25'W - counties of Park; Sweet Grass."],
+        BBOX[44.99,-111.05,46.23,-109.41]],
     ID["EPSG",11361]]

@@ -13,7 +13,7 @@ GEOGCRS["Kertau 1968",
             ANGLEUNIT["degree",0.0174532925199433]],
     USAGE[
         SCOPE["Geodesy."],
-        AREA["Malaysia - West Malaysia onshore and offshore east coast; Singapore - onshore and offshore."],
+        AREA["Malaysia - Peninsular Malaysia onshore and offshore east coast; Singapore - onshore and offshore."],
         BBOX[1.13,99.59,7.81,105.82]],
     ID["EPSG",4245],
     REMARK["Not used for metrication of RSO grid - see Kertau (RSO) (CRS code 4751). Replaced by GDM2000 (CRS code 4742)."]]

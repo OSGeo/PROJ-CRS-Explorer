@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / WISCRS Door (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - Door county."],
-        BBOX[44.67,-87.74,45.43,-86.8]],
+        BBOX[44.67,-87.77,45.45,-86.24]],
     ID["EPSG",7542]]

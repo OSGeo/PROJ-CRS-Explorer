@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / New Mexico West (ftUS)",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - New Mexico - counties of Catron; Cibola; Grant; Hidalgo; Luna; McKinley; San Juan; Sierra."],
-        BBOX[31.33,-109.06,37,-106.32]],
+        BBOX[31.33,-109.06,37.01,-106.34]],
     ID["EPSG",6533]]

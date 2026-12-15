@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Gresham-Warm Springs zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Gresham-Warm Springs area."],
-        BBOX[45.02,-122.43,45.55,-121.68]],
+        BBOX[45.02,-122.42,45.55,-121.72]],
     ID["EPSG",6831]]

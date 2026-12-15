@@ -40,5 +40,5 @@ COMPOUNDCRS["NAD83 / New York East (ftUS) + NAVD88 height (ftUS)",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - New York mainland - counties of Albany; Clinton; Columbia; Delaware; Dutchess; Essex; Franklin; Fulton; Greene; Hamilton; Herkimer; Montgomery; Orange; Otsego; Putnam; Rensselaer; Rockland; Saratoga; Schenectady; Schoharie; St Lawrence; Sullivan; Ulster; Warren; Washington; Westchester."],
-        BBOX[40.88,-75.87,45.02,-73.23]],
+        BBOX[40.87,-75.87,45.02,-73.24]],
     ID["EPSG",8764]]

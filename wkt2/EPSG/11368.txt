@@ -40,6 +40,6 @@ PROJCRS["NAD83(2011) / RMTCRS Interstate 83 (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey."],
-        AREA["United States (USA) - Montana - Interstate."],
-        BBOX[45.7,-106.33,47.89,-103.91]],
+        AREA["United States (USA) - Montana east of approximately 106°12'W and between approximately 45°47'N and 47°48'N - Interstate."],
+        BBOX[45.78,-106.2,47.8,-104.04]],
     ID["EPSG",11368]]

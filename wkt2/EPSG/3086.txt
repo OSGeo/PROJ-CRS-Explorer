@@ -37,5 +37,5 @@ PROJCRS["NAD83 / Florida GDL Albers",
     USAGE[
         SCOPE["State-wide spatial data management."],
         AREA["United States (USA) - Florida."],
-        BBOX[24.41,-87.63,31.01,-79.97]],
+        BBOX[24.39,-87.64,31.01,-79.97]],
     ID["EPSG",3086]]

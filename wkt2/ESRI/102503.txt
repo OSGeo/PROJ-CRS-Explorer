@@ -34,5 +34,5 @@ PROJCRS["OCRS_Bend-Redmond-Prineville_NAD_1983_CORS96_LCC_Feet_Intl",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Oregon - Bend-Redmond-Prineville area."],
-        BBOX[43.76,-121.88,44.98,-119.79]],
+        BBOX[43.88,-121.71,44.63,-119.99]],
     ID["ESRI",102503]]

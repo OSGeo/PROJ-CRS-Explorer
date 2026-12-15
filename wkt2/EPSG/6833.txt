@@ -34,5 +34,5 @@ PROJCRS["NAD83(CORS96) / Oregon La Grande zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - La Grande area."],
-        BBOX[45.13,-118.17,45.8,-117.14]],
+        BBOX[45.21,-118.15,45.64,-117.14]],
     ID["EPSG",6833]]

@@ -5,6 +5,6 @@ VERTCRS["GDM_2000",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Not known."],
-        AREA["Malaysia - onshore and offshore. Includes peninsular Malayasia, Sabah and Sarawak."],
+        AREA["Malaysia - onshore and offshore. Includes Peninsular Malaysia, Sabah and Sarawak."],
         BBOX[0.85,98.02,7.81,119.61]],
     ID["ESRI",115717]]

@@ -6,5 +6,5 @@ VERTCRS["MSL_Hawaii_height_(ftUS)",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Hawaii - main islands onshore."],
-        BBOX[18.87,-160.3,22.29,-154.74]],
+        BBOX[18.86,-160.31,22.3,-154.75]],
     ID["ESRI",105796]]

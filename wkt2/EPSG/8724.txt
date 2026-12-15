@@ -39,6 +39,6 @@ COMPOUNDCRS["NAD83 / Delaware (ftUS) + NAVD88 height (ftUS)",
                 LENGTHUNIT["US survey foot",0.304800609601219]]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["United States (USA) - Delaware - counties of Kent; New Castle; Sussex."],
-        BBOX[38.44,-75.8,39.85,-74.97]],
+        AREA["United States (USA) - Delaware."],
+        BBOX[38.45,-75.79,39.84,-74.98]],
     ID["EPSG",8724]]

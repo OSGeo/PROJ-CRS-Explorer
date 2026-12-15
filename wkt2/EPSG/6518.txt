@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Nevada Central",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - Nevada - counties of Lander; Nye."],
-        BBOX[36,-118.19,41,-114.99]],
+        BBOX[35.96,-118.2,41.01,-115]],
     ID["EPSG",6518]]

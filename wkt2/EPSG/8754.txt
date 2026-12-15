@@ -40,5 +40,5 @@ COMPOUNDCRS["NAD83 / Mississippi West (ftUS) + NAVD88 height (ftUS)",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - Mississippi - counties of Adams; Amite; Bolivar; Carroll; Claiborne; Coahoma; Copiah; De Soto; Franklin; Grenada; Hinds; Holmes; Humphreys; Issaquena; Jefferson; Jefferson Davis; Lawrence; Leflore; Lincoln; Madison; Marion; Montgomery; Panola; Pike; Quitman; Rankin; Sharkey; Simpson; Sunflower; Tallahatchie; Tate; Tunica; Walthall; Warren; Washington; Wilkinson; Yalobusha; Yazoo."],
-        BBOX[31,-91.65,35.01,-89.37]],
+        BBOX[30.99,-91.66,35,-89.38]],
     ID["EPSG",8754]]

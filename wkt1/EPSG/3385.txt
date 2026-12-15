@@ -1,6 +1,6 @@
-PROJCS["GDM2000 / Kelantan Grid",
+PROJCS["GDM2000 / Kelantan Grid (E-N)",
     GEOGCS["GDM2000",
-        DATUM["Geodetic_Datum_of_Malaysia_2000",
+        DATUM["Geocentric_Datum_of_Malaysia_2000",
             SPHEROID["GRS 1980",6378137,298.257222101,
                 AUTHORITY["EPSG","7019"]],
             AUTHORITY["EPSG","6742"]],

@@ -33,6 +33,6 @@ PROJCRS["NAD83 / UTM zone 8N",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
-        AREA["North America - between 138°W and 132°W - onshore and offshore. Canada - British Columbia; Northwest Territiories; Yukon. United States (USA) - Alaska."],
+        AREA["North America - between 138°W and 132°W - onshore and offshore. Canada - British Columbia; Northwest Territories; Yukon. United States (USA) - Alaska."],
         BBOX[48.06,-138,79.42,-132]],
     ID["EPSG",26908]]

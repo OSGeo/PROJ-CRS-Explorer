@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / RMTCRS Phillips 83 (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Montana - Phillips."],
-        BBOX[47.36,-109.03,49.09,-107.04]],
+        BBOX[47.36,-109.03,49.01,-107.04]],
     ID["EPSG",11377]]

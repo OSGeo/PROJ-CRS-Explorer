@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / InGCS Clark-Floyd-Scott (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Indiana - counties of Clark, Floyd and Scott."],
-        BBOX[38.17,-86.04,38.84,-85.41]],
+        BBOX[38.18,-86.04,38.84,-85.41]],
     ID["EPSG",7275]]

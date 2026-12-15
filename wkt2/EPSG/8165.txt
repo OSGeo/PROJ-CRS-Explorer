@@ -34,5 +34,5 @@ PROJCRS["NAD83(HARN) / WISCRS Iowa (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - Iowa county."],
-        BBOX[42.81,-90.43,43.21,-89.83]],
+        BBOX[42.81,-90.44,43.21,-89.83]],
     ID["EPSG",8165]]

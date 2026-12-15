@@ -1,22 +1,22 @@
 pyproj info:
     pyproj: 3.8.0
-PROJ (runtime): 9.9.0
-PROJ (compiled): 9.9.0
+PROJ (runtime): 9.9.1
+PROJ (compiled): 9.9.1
   data dir: /usr/share/proj/
 user_data_dir: /tmp/proj
-PROJ DATA (recommended version): 1.25
+PROJ DATA (recommended version): 1.26
 PROJ Database: 1.7
-EPSG Database: v13.102 [2026-08-27]
+EPSG Database: v13.108 [2026-11-30]
 ESRI Database: ArcGIS Pro 3.6 [2025-12-01]
 IGNF Database: 3.1.0 [2019-05-24]
 
 System:
-    python: 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]
+    python: 3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]
 executable: /home/venv/bin/python3
-   machine: Linux-6.17.0-1022-azure-x86_64-with-glibc2.39
+   machine: Linux-7.0.0-1018-aws-x86_64-with-glibc2.39
 
 Python deps:
-   certifi: 2026.7.22
+   certifi: 2026.11.20
     Cython: None
 setuptools: None
-       pip: 26.2.1
+       pip: 26.3.1

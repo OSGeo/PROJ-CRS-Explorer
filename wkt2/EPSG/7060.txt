@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / IaRCS zone 4",
     USAGE[
         SCOPE["Highway engineering."],
         AREA["United States (USA) - Iowa - counties of Buena Vista; Calhoun; Cherokee; Franklin; Hamilton; Hardin; Humboldt; Ida; Plymouth; Pocahontas; Sac; Webster; Woodbury; Wright."],
-        BBOX[42.2,-96.65,42.92,-93]],
+        BBOX[42.2,-96.64,42.92,-93]],
     ID["EPSG",7060]]

@@ -36,6 +36,6 @@ PROJCRS["NAD_1983_HARN_StatePlane_California_IV_FIPS_0404",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - California - counties Fresno; Inyo; Kings; Monterey; San Benito; Tulare."],
-        BBOX[35.78,-122.01,37.58,-115.62]],
+        AREA["United States (USA) - California - counties of Fresno; Inyo; Kings; Monterey; San Benito; Tulare."],
+        BBOX[35.78,-122.06,37.59,-115.64]],
     ID["ESRI",102244]]

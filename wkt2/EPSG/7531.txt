@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / WISCRS Bayfield (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - Bayfield county."],
-        BBOX[46.15,-91.56,47.01,-90.75]],
+        BBOX[46.15,-91.56,47.22,-90.73]],
     ID["EPSG",7531]]

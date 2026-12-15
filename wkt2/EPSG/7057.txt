@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / IaRCS zone 1",
     USAGE[
         SCOPE["Highway engineering."],
         AREA["United States (USA) - Iowa - counties of Clay; Dickinson; Emmet; Kossuth; Lyon; O'Brien; Osceola; Palo Alto; Sioux."],
-        BBOX[42.9,-96.6,43.51,-93.97]],
+        BBOX[42.9,-96.61,43.51,-93.97]],
     ID["EPSG",7057]]

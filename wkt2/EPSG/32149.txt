@@ -37,5 +37,5 @@ PROJCRS["NAD83 / Washington South",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - Washington - counties of Adams; Asotin; Benton; Clark; Columbia; Cowlitz; Franklin; Garfield; Grant south of approximately 47°30'N; Grays Harbor; Kittitas; Klickitat; Lewis; Mason; Pacific; Pierce; Skamania; Thurston; Wahkiakum; Walla Walla; Whitman; Yakima."],
-        BBOX[45.54,-124.4,47.61,-116.91]],
+        BBOX[45.54,-124.43,47.61,-116.91]],
     ID["EPSG",32149]]

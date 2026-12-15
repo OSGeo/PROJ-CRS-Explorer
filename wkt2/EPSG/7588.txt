@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / WISCRS Ashland (ftUS)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - Ashland county."],
-        BBOX[45.98,-90.93,47.09,-90.3]],
+        BBOX[45.98,-90.93,47.31,-89.95]],
     ID["EPSG",7588]]

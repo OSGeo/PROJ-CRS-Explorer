@@ -30,6 +30,6 @@ PROJCRS["Kertau 1968 / Sembilan and Melaka Grid",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Cadastre."],
-        AREA["Malaysia - West Malaysia - Negeri Sembilan and Melaka."],
+        AREA["Malaysia - Peninsular Malaysia - Negeri Sembilan and Melaka."],
         BBOX[2.03,101.7,3.28,102.71]],
     ID["EPSG",4391]]

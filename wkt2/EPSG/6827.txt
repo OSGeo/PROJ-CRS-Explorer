@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Grants Pass-Ashland zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Grants Pass-Ashland area."],
-        BBOX[41.88,-123.95,42.85,-122.37]],
+        BBOX[41.99,-123.92,42.7,-122.5]],
     ID["EPSG",6827]]

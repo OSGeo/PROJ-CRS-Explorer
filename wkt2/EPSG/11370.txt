@@ -34,6 +34,6 @@ PROJCRS["NAD83(2011) / RMTCRS Mission 83 (m)",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Engineering survey."],
-        AREA["United States (USA) - Montana - Mission."],
-        BBOX[47.03,-115.29,48.14,-113.46]],
+        AREA["United States (USA) - Montana between approximately 47°07'N and 48°03'N and approximately 115°09'W and 114°W - Mission."],
+        BBOX[47.12,-115.16,48.06,-113.59]],
     ID["EPSG",11370]]

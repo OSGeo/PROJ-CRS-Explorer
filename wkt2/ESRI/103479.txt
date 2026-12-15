@@ -34,5 +34,5 @@ PROJCRS["NAD_1983_CORS96_StatePlane_Nevada_East_FIPS_2701_Ft_US",
     USAGE[
         SCOPE["Not known."],
         AREA["United States (USA) - Nevada - counties of Clark; Elko; Eureka; Lincoln; White Pine."],
-        BBOX[34.99,-117.01,42,-114.03]],
+        BBOX[35,-117.02,42.01,-114.03]],
     ID["ESRI",103479]]

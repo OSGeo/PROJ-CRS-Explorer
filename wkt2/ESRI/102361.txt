@@ -37,5 +37,5 @@ PROJCRS["NAD_1983_HARN_StatePlane_Puerto_Rico_Virgin_Islands_FIPS_5200",
     USAGE[
         SCOPE["Not known."],
         AREA["Puerto Rico and US Virgin Islands - onshore."],
-        BBOX[17.62,-67.97,18.57,-64.51]],
+        BBOX[17.62,-68,18.57,-64.51]],
     ID["ESRI",102361]]

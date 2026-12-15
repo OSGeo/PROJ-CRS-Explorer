@@ -34,5 +34,5 @@ PROJCRS["American Samoa 1962 / American Samoa Lambert",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["American Samoa - Tutuila, Aunu'u, Ofu, Olesega and Ta'u islands."],
-        BBOX[-14.43,-170.88,-14.11,-169.38]],
+        BBOX[-14.42,-170.9,-14.1,-169.36]],
     ID["EPSG",3102]]

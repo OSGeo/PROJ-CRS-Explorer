@@ -33,6 +33,6 @@ PROJCRS["OCRS_Columbia_River_East_NAD_1983_CORS96_LCC_Meters",
             LENGTHUNIT["metre",1]],
     USAGE[
         SCOPE["Not known."],
-        AREA["United States (USA) - Oregon - Columbia River area between approximately 122°03'W and 118°53'W."],
-        BBOX[45.49,-122.05,46.08,-118.89]],
+        AREA["United States (USA) - Oregon - Columbia River area between approximately 122°07'W and 118°20'W."],
+        BBOX[45.55,-122.12,45.93,-118.34]],
     ID["ESRI",102535]]

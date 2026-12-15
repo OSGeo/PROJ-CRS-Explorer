@@ -34,5 +34,5 @@ PROJCRS["NAD83(HARN) / WISCRS Marinette (ftUS)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Wisconsin - Marinette county."],
-        BBOX[44.96,-88.43,45.8,-87.48]],
+        BBOX[44.76,-88.43,45.8,-87.44]],
     ID["EPSG",8148]]

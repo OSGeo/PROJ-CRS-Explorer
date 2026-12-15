@@ -34,5 +34,5 @@ PROJCRS["NAD83(NSRS2007) / New Mexico Central",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - New Mexico - counties of Bernalillo; Dona Ana; Lincoln; Los Alamos; Otero; Rio Arriba; Sandoval; Santa Fe; Socorro; Taos; Torrance; Valencia."],
-        BBOX[31.78,-107.73,37,-104.84]],
+        BBOX[31.78,-107.73,37.01,-104.84]],
     ID["EPSG",3617]]

@@ -34,5 +34,5 @@ PROJCRS["NAD83(HARN) / New Mexico East",
     USAGE[
         SCOPE["Engineering survey, topographic mapping."],
         AREA["United States (USA) - New Mexico - counties of Chaves; Colfax; Curry; De Baca; Eddy; Guadalupe; Harding; Lea; Mora; Quay; Roosevelt; San Miguel; Union."],
-        BBOX[32,-105.72,37,-102.99]],
+        BBOX[31.99,-105.73,37.01,-103]],
     ID["EPSG",2825]]

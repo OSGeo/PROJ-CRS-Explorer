@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Bend-Klamath Falls zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Bend-Klamath Falls area."],
-        BBOX[41.88,-122.45,43.89,-120.77]],
+        BBOX[41.99,-122.03,43.88,-120.76]],
     ID["EPSG",6790]]

@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Dufur-Madras zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Dufur-Madras area."],
-        BBOX[44.63,-121.95,45.55,-120.46]],
+        BBOX[44.62,-121.95,45.55,-120.16]],
     ID["EPSG",6818]]

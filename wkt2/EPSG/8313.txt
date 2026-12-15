@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Canyon City-Burns zone (m)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Canyon City-Burns area."],
-        BBOX[43.52,-119.22,44.36,-118.52]],
+        BBOX[43.53,-119.22,44.28,-118.55]],
     ID["EPSG",8313]]

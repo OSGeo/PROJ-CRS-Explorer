@@ -35,5 +35,5 @@ PROJCRS["NAD83(2011) / Oregon Denio-Burns zone (ft)",
     USAGE[
         SCOPE["Engineering survey."],
         AREA["United States (USA) - Oregon - Denio-Burns area."],
-        BBOX[41.88,-119.41,43.54,-117.67]],
+        BBOX[41.99,-119.45,43.54,-117.86]],
     ID["EPSG",8320]]
